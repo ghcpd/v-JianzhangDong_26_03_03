@@ -1,6 +1,6 @@
 from typing import List
 from app.models.feature_models import Feature
-from app.clients.external_client import check_external
+from app.clients import external_client
 
 
 class FeatureService:
@@ -9,7 +9,8 @@ class FeatureService:
         self.limit = limit
 
     async def list_features(self) -> List[Feature]:
-        await check_external()
+        # call external client dynamically so tests can monkeypatch it
+        await external_client.check_external()
 
         return [
             Feature(id=i, name=f"feature-{i}", enabled=True)
