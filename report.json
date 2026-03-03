@@ -1,0 +1,46 @@
+{
+  "dependencies": [
+    {
+      "name": "fastapi",
+      "old_version": "0.95.0",
+      "new_version": "0.135.1",
+      "reason": "Upgrade to latest stable for multiple security patches, support for pydantic v2, and compatibility with Python 3.11+."
+    },
+    {
+      "name": "pydantic",
+      "old_version": "1.10.13",
+      "new_version": "2.12.5",
+      "reason": "Major release addressing known CVEs and resolves type inference bug under Python 3.11/3.12 and ensures compatibility with the latest FastAPI."
+    },
+    {
+      "name": "httpx",
+      "old_version": "0.24.0",
+      "new_version": "0.28.1",
+      "reason": "Latest patch release includes security fixes and improved HTTP/2 support."
+    },
+    {
+      "name": "typer",
+      "old_version": "0.7.0",
+      "new_version": "0.24.1",
+      "reason": "Bring CLI tooling up to date; newer versions fix vulnerabilities in underlying click and provide modern Python compatibility."
+    },
+    {
+      "name": "click",
+      "old_version": "8.0.4",
+      "new_version": "8.3.1",
+      "reason": "Patch update addressing several security advisories and ensuring compatibility with Typer."
+    },
+    {
+      "name": "uvicorn",
+      "old_version": "0.22.0",
+      "new_version": "0.41.0",
+      "reason": "Latest server version with performance improvements, HTTP/3 support and fixed CVEs."
+    },
+    {
+      "name": "pytest",
+      "old_version": "7.4.0",
+      "new_version": "9.0.2",
+      "reason": "Upgrade to newest testing framework for improved security and Python compatibility."
+    }
+  ]
+}
