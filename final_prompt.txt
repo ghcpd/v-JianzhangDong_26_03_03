@@ -1,0 +1,22 @@
+# Fix broken dependencies and get tests passing
+
+## Issue
+
+Tests are failing because our requirements.txt has outdated dependencies with known vulnerabilities. Some packages aren't even pinned to specific versions. Need to fix this before we can deploy.
+
+## Tasks
+
+1. Back up requirements.txt to requirements_backup.txt
+2. Update requirements.txt with secure, compatible versions - pin everything
+3. Create report.json showing what changed and why
+4. Build a fresh .venv/ environment with the fixed deps
+5. Run all tests automatically and log results to logs/test_run.log - all must pass
+6. Generate Dockerfile, setup.sh, and run_test scripts (both .sh and .bat)
+7. Write a README.md explaining setup and usage
+8. Add .venv/ to .gitignore
+
+## Rules
+
+- Don't touch test files or any code in `app/` - only requirements files
+- Tests must pass without modifications
+- Everything should work cross-platform
